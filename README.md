@@ -27,6 +27,3 @@ This site showcases my skills, projects, education, certifications, and connects
 - **GitHub Pages** – Hosting  
 - **Google Search Console** – Indexing & SEO  
 
----
-
-## 📁 Project Structure
